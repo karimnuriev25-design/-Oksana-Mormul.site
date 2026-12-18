@@ -1,0 +1,18 @@
+# Поддерживается, например, Cloudflare Pages и Netlify.
+# Файлы с обычными именами не помечены immutable: обновления не застрянут в кэше.
+/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/images/*
+  Cache-Control: public, max-age=604800
+/icons/*
+  Cache-Control: public, max-age=604800
+/fonts/*
+  Cache-Control: public, max-age=604800
+/videos/*
+  Cache-Control: public, max-age=604800
+/*.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache

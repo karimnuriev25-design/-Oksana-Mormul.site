@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oksana-mormul.karimnuriev25.chatgpt.site/sitemap.xml
